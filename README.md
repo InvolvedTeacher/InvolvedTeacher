@@ -1,4 +1,15 @@
+# Hi there
+a
 ## Hi there 👋
+a
+### Hi there
+a
+#### Hi there
+a
+##### Hi there
+a
+###### Hi there
+a
 
 <!--
 **InvolvedTeacher/InvolvedTeacher** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,7 +25,3 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-##### Languages
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,cs,godot" />
-</p>
