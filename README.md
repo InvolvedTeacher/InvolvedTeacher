@@ -1,5 +1,5 @@
 # 👋 Hello! Welcome to my page.
-I'm David, a vocational training teacher from Spain and a software developer.
+I'm David, a vocational training teacher from Spain and a software and game developer.
 
 ### Currently teaching
 - 🖥️ Network services administration
